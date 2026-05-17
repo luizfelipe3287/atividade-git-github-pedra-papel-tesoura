@@ -4,10 +4,10 @@ Projeto acadêmico utilizando Git e GitHub pelo terminal.
 
 ## Integrante
 
-- Felipe
+- Luiz
 - Fabio
-- Eduardo
-- João
+- Eduardo Vinicios
+- João Menegassi
 
 ## Como executar
 
